@@ -1,0 +1,12 @@
+[package]
+name = "ferrum_asset_shield"
+version = "0.1.0"
+edition = "2021"
+authors = ["BOZO"]
+license = "MIT"
+description = "Authenticated encrypted asset container (FAS1) for Rust GUI and desktop applications"
+
+[dependencies]
+ferrum_krypt = { path = "../ferrum_krypt" }
+thiserror = "2"
+zeroize = "1.8"

@@ -1,0 +1,21 @@
+[package]
+name = "ferrum_cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["BOZO"]
+license = "MIT"
+description = "Unified CLI and RUSTC_WRAPPER compiler driver for FerrumLLVM"
+
+[[bin]]
+name = "ferrum"
+path = "src/bin/ferrum.rs"
+
+[[bin]]
+name = "ferrum-rustc"
+path = "src/bin/ferrum_rustc.rs"
+
+[dependencies]
+ferrum_asset_shield = { path = "../ferrum_asset_shield" }
+ferrum_crypter = { path = "../ferrum_crypter" }
+ferrum_pe_audit = { path = "../ferrum_pe_audit" }
+serde_json = "1"

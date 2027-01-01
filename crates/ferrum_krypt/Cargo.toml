@@ -1,0 +1,15 @@
+[package]
+name = "ferrum_krypt"
+version = "0.1.0"
+edition = "2021"
+authors = ["BOZO"]
+license = "MIT"
+description = "Lightweight duplex AEAD, domain-separated hashing, and split-key primitives for FerrumLLVM"
+
+[features]
+default = ["std"]
+std = ["zeroize/alloc", "dep:getrandom"]
+
+[dependencies]
+zeroize = { version = "1.8", default-features = false, features = ["derive"] }
+getrandom = { version = "0.2", optional = true }

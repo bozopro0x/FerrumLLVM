@@ -1,0 +1,12 @@
+[package]
+name = "ferrum_macros"
+version = "0.1.0"
+edition = "2021"
+authors = ["BOZO"]
+license = "MIT"
+description = "Compile-time constant masking, string encryption, and struct layout randomization macros for FerrumLLVM"
+
+[lib]
+proc-macro = true
+
+[dependencies]

@@ -1,0 +1,13 @@
+[package]
+name = "ferrum_vm"
+version = "0.1.0"
+edition = "2021"
+authors = ["BOZO"]
+license = "MIT"
+description = "Encrypted bytecode virtual machine, obfuscated register file, and rotating secret vault for FerrumLLVM"
+
+[dependencies]
+ferrum_krypt = { path = "../ferrum_krypt" }
+ferrum_macros = { path = "../ferrum_macros" }
+zeroize = { version = "1.8", features = ["derive"] }
+thiserror = "2"

@@ -1,0 +1,12 @@
+[package]
+name = "ferrum_crypter"
+version = "0.1.0"
+edition = "2021"
+authors = ["BOZO"]
+license = "MIT"
+description = "PE64 payload crypter and LLVM-obfuscated stub loader for FerrumLLVM"
+
+[dependencies]
+ferrum_krypt = { path = "../ferrum_krypt" }
+thiserror = "2"
+zeroize = "1.8"

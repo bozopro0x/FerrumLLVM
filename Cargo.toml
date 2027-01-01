@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/ferrum_krypt",
+    "crates/ferrum_macros",
+    "crates/ferrum_vm",
+    "crates/ferrum_asset_shield",
+    "crates/ferrum_pe_audit",
+    "crates/ferrum_crypter",
+    "crates/ferrum_cli",
+]
+
+[profile.release]
+opt-level = 3
+lto = false
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
+debug = false
